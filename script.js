@@ -2,21 +2,24 @@ const LINKS_FALLBACK = [
   {
     url: 'https://www.youtube.com/@entreacordesypixeles',
     title: 'Entre Acordes y Píxeles',
-    image: './entreacordesypixeles.png'
+    image: './entreacordesypixeles.png',
+    description: 'Canal documentativo de musica'
   },
   {
-    url: 'https://www.youtube.com/@KaraokePartyES',
-    title: 'KaraokePartyES',
-    image: './karaokepartyes.jpg'
+    url: 'https://www.youtube.com/@tobicaraballo',
+    title: 'tobicaraballo_',
+    image: './tobicarballo_.jpg',
+    description: 'Canal de covers en guitarra'
   },
   {
     url: 'https://github.com/LosTomobri',
     title: 'LosTomobri · GitHub',
-    image: './github.png'
+    image: './github.png',
+    description: 'Proyectos'
   }
 ];
 
-function createLinkCard({ url, title, image }) {
+function createLinkCard({ url, title, image, description }) {
   const a = document.createElement('a');
   a.className = 'link';
   a.href = url;
@@ -87,6 +90,13 @@ function createLinkCard({ url, title, image }) {
   t.textContent = title;
 
   text.appendChild(t);
+
+  if (description) {
+    const meta = document.createElement('div');
+    meta.className = 'link-meta';
+    meta.textContent = description;
+    text.appendChild(meta);
+  }
 
   a.appendChild(icon);
   a.appendChild(text);
