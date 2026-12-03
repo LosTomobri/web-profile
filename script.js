@@ -8,13 +8,13 @@ const LINKS_FALLBACK = [
   {
     url: 'https://www.youtube.com/@tobicaraballo',
     title: 'tobicaraballo_',
-    image: './tobicarballo_.jpg',
+    image: './profile.webp',
     description: 'Canal de covers en guitarra'
   },
   {
     url: 'https://github.com/LosTomobri',
     title: 'LosTomobri · GitHub',
-    image: './github.png',
+    image: './profile.webp',
     description: 'Proyectos'
   }
 ];
@@ -78,7 +78,7 @@ function createLinkCard({ url, title, image, description }) {
   img.alt = '';
   img.loading = 'lazy';
   img.decoding = 'async';
-  img.src = image || './profile.png';
+  img.src = image || './profile.webp';
 
   icon.appendChild(img);
 
